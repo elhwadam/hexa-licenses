@@ -1,1 +1,2 @@
 # HEXA revoked keys (one key id per line)
+412DFA6AF982  # 2026-12-20
