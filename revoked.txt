@@ -1,0 +1,1 @@
+# HEXA revoked keys (one key id per line)
